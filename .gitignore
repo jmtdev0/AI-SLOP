@@ -1,0 +1,48 @@
+# ── Video / audio files ──
+*.mp4
+*.mp3
+*.aac
+*.wav
+*.mkv
+*.webm
+
+# ── Credentials & secrets ──
+.env
+*.env
+client_secret*.json
+token*.json
+*credentials*.json
+*oauth*.json
+
+# ── Python ──
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# ── Build artifacts & intermediates ──
+*/raw_clips/
+*/normalized/
+*/segments/
+*/transitions_out/
+*/temp/
+*/output/
+
+# ── IDE / editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS junk ──
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ── Claude Code ──
+.claude/
+Closer Polygons/iframes/
+Melancholia/prototype_frames/

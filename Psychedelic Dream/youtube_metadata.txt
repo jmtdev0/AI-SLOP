@@ -1,0 +1,31 @@
+TITLE:
+All Things Change, Nothing Perishes — Psychedelic Dream
+
+DESCRIPTION:
+A psychedelic meditation on the passage of time and the metamorphosis of feelings.
+
+Fragments of memory dissolve into spirals of color. Jellyfish drift through space,
+clocks melt into fire, and kaleidoscopes refract the light of forgotten dreams.
+Between the chaos, poetry floats in four languages — whispers about time,
+consciousness, and the spaces between us.
+
+"Omnia mutantur, nihil interit" — All things change, nothing perishes. (Ovid)
+
+---
+
+Music
+"Kairi's Theme (SLOWED)" — Original composition by Yoko Shimomura (Kingdom Hearts)
+Slowed version by zZzSamz (https://www.youtube.com/watch?v=yeeEUvYBWLE)
+
+Footage sources
+Kingdom Hearts footage (c) Square Enix / Disney
+Stock footage from Pexels (pexels.com) — free license
+Additional footage from YouTube (fair use)
+
+Poetry (original multilingual compositions)
+Spanish - English - Japanese - Latin
+
+Made with
+Python, FFmpeg, librosa, and a dream
+
+#psychedelic #art #kingdomhearts #timelapse #poetry #experimental

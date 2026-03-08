@@ -1,0 +1,40 @@
+﻿[Script Info]
+Title: Psychedelic Dream Overlays
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: GoldLatin,Times New Roman,48,&H0040B0D8,&H000000FF,&H00102030,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,5,0,0,0,1
+Style: GoldJP,Yu Mincho,52,&H0040B0D8,&H000000FF,&H00102030,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.30,0:00:04.78,GoldLatin,,0,0,0,,{\an5\pos(833,428)\fad(325,389)}Omnia mutantur, nihil interit
+Dialogue: 0,0:00:05.06,0:00:07.68,GoldLatin,,0,0,0,,{\an5\pos(1014,655)\fad(398,550)}El silencio tiene forma de laberinto
+Dialogue: 0,0:00:08.40,0:00:11.51,GoldJP,,0,0,0,,{\an5\pos(1592,212)\fad(396,564)}星が色を呼吸する
+Dialogue: 0,0:00:13.14,0:00:15.55,GoldLatin,,0,0,0,,{\an5\pos(1236,772)\fad(417,485)}Tempus fugit in aeternum
+Dialogue: 0,0:00:18.13,0:00:21.52,GoldJP,,0,0,0,,{\an5\pos(1110,711)\fad(345,474)}光と闇の間で踊る
+Dialogue: 0,0:00:24.33,0:00:27.35,GoldJP,,0,0,0,,{\an5\pos(1519,787)\fad(303,340)}現実は幻想の鏡
+Dialogue: 0,0:00:29.72,0:00:32.56,GoldLatin,,0,0,0,,{\an5\pos(1050,225)\fad(401,423)}Time is a spiral, not a line
+Dialogue: 0,0:00:35.71,0:00:38.79,GoldLatin,,0,0,0,,{\an5\pos(626,443)\fad(558,566)}Lux in tenebris lucet
+Dialogue: 0,0:00:39.49,0:00:41.89,GoldLatin,,0,0,0,,{\an5\pos(1245,744)\fad(596,598)}The universe breathes in color
+Dialogue: 0,0:00:46.02,0:00:48.35,GoldLatin,,0,0,0,,{\an5\pos(851,796)\fad(358,405)}In somnis veritas latet
+Dialogue: 0,0:00:51.43,0:00:54.92,GoldLatin,,0,0,0,,{\an5\pos(556,851)\fad(317,372)}Las estrellas sangran luz antigua
+Dialogue: 0,0:00:56.79,0:00:59.00,GoldJP,,0,0,0,,{\an5\pos(923,736)\fad(342,305)}夢の中で時間が溶ける
+Dialogue: 0,0:01:03.32,0:01:05.79,GoldLatin,,0,0,0,,{\an5\pos(906,297)\fad(589,316)}We are the dreamers of dreams
+Dialogue: 0,0:01:07.10,0:01:10.80,GoldLatin,,0,0,0,,{\an5\pos(351,503)\fad(437,401)}Navego entre fragmentos de realidad
+Dialogue: 0,0:01:12.00,0:01:14.73,GoldLatin,,0,0,0,,{\an5\pos(355,455)\fad(566,357)}El tiempo se disuelve en espirales
+Dialogue: 0,0:01:16.90,0:01:20.25,GoldLatin,,0,0,0,,{\an5\pos(1597,823)\fad(515,537)}Soy el eco de un sueño olvidado
+Dialogue: 0,0:01:22.82,0:01:26.69,GoldLatin,,0,0,0,,{\an5\pos(1140,768)\fad(574,461)}Per aspera ad astra
+Dialogue: 0,0:01:27.72,0:01:31.10,GoldLatin,,0,0,0,,{\an5\pos(1171,265)\fad(481,571)}Consciousness expands beyond the veil
+Dialogue: 0,0:01:32.02,0:01:35.38,GoldLatin,,0,0,0,,{\an5\pos(792,396)\fad(535,398)}Reality melts like clockwork
+Dialogue: 0,0:01:35.82,0:01:38.65,GoldJP,,0,0,0,,{\an5\pos(333,780)\fad(378,365)}意識は宇宙の波
+Dialogue: 0,0:01:41.26,0:01:43.36,GoldLatin,,0,0,0,,{\an5\pos(615,244)\fad(477,350)}Omnia mutantur, nihil interit
+Dialogue: 0,0:01:45.04,0:01:48.88,GoldLatin,,0,0,0,,{\an5\pos(947,548)\fad(389,362)}El silencio tiene forma de laberinto
+Dialogue: 0,0:01:49.36,0:01:53.24,GoldJP,,0,0,0,,{\an5\pos(1555,305)\fad(311,544)}星が色を呼吸する
+Dialogue: 0,0:01:54.84,0:01:56.86,GoldLatin,,0,0,0,,{\an5\pos(1025,381)\fad(388,353)}Tempus fugit in aeternum
+Dialogue: 0,0:02:00.23,0:02:03.93,GoldJP,,0,0,0,,{\an5\pos(1355,365)\fad(363,538)}光と闇の間で踊る
